@@ -1,12 +1,3 @@
-"""
-MEMBER 4: GUI and integration (ttk)
-Flow:  Start screen (choose algorithm from a drop-down) -> Input screen
-       -> Run -> Result window.
-Contains no algorithm logic. It only collects input, calls the other
-files, and displays results.
-Run:  python main_gui.py
-"""
-
 import tkinter as tk
 from tkinter import ttk
 

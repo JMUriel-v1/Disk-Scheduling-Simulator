@@ -1,12 +1,3 @@
-"""
-MEMBER 2: FCFS and SSTF
-Each function returns the shared result dictionary:
-  algorithm, initial_head, sequence, path, movements, total
-For FCFS/SSTF, 'path' is the same as 'sequence'.
-These functions never print and never modify the original queue.
-"""
-
-
 def build_result(name, head, sequence, path):
     """Compute movements (absolute differences) and total for a path."""
     movements = []

@@ -1,10 +1,3 @@
-"""
-MEMBER 3: SCAN (Elevator) and comparison
-Uses the same result format as fcfs_sstf.py.
-SCAN rule: move in the chosen direction, go all the way to the disk
-boundary, then reverse and serve the remaining requests.
-"""
-
 from fcfs_sstf import build_result
 
 

@@ -1,9 +1,3 @@
-"""
-MEMBER 1: Input and validation
-Turns raw user input (strings) into clean data, or returns an error message.
-This file never prints anything. It only returns.
-"""
-
 VALID_DIRECTIONS = ("up", "down")
 
 
